@@ -40,8 +40,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ![Screen Shot](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%20Image%204.png)
 ![Screen Shot](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%20Image%205.png)
 ![Screen Shot](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%20Image%206.png)
-![Screen Shot](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%20Image%207.png)
-![Screen Shot](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%20Image%208.png)
+![Screen Shot](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%207.png)
+![Screen Shot](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%208.png)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
