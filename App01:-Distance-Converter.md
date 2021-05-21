@@ -45,7 +45,6 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing%20Images/Testing%20App01.png)
 
-*This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
 *A screen shot of the Web App version of the distance converter should be placed here*
 ## Testing: Black Box (30 Marks)
