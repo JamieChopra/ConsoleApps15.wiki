@@ -77,8 +77,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 23 | Metric BMI = 40 | Centimetres = 152; Kilograms = 93; | BMI = 40 Prints a message stating they're Obese Class 3 | BMI = 40.2 'You are in obese class 3.' | Successful |
 | 24 | Metric BMI = >40 | Centimetres = 152; Kilograms = 120; | BMI = >40 Prints a message stating they're Obese Class 3 | BMI = 51.9 'You are in obese class 3.' | Successful |
 
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+Imperial: https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Docs/App02%20Imperial%20Testing.txt
+
+Metric: https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Docs/App02%20Metric%20Testing.txt
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
