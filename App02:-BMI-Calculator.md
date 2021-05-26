@@ -52,7 +52,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Imperial BMI = 0 | Stone = 0; Pounds = 0; Feet = 0; Inches = 0 | BMI = 0 Prints a message stating they're underweight | BMI = 0 'You are underweight.' | Successful |
+| 01 | Imperial BMI = 0 | Stone = 0; Pounds = 0; Feet = 0; Inches = 0 | BMI = 0 Prints an error message | BMI = 0 ''Your current BMI is NaN' | Successful |
 | 02 | Imperial BMI = 18 | Stone = 9; Pounds = 9; Feet = 6; Inches = 0 | BMI = 18 Prints a message stating they're underweight | BMI = 18 'You are underweight.' | Successful |
 | 03 | Imperial BMI = 19 | Stone = 10; Pounds = 0; Feet = 6; Inches = 0 | BMI = 19 Prints a message stating they're at a normal weight | BMI = 19 'You are a normal weight.' | Successful |
 | 04 | Imperial BMI = 24 | Stone = 12; Pounds = 12; Feet = 6; Inches = 0 | BMI = 24 Prints a message stating they're at a normal weight | BMI = 24 'You are a normal weight.' | Successful |
