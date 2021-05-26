@@ -82,7 +82,6 @@ Imperial: https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppPro
 Metric: https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Docs/App02%20Metric%20Testing.txt
 
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
 1. The addition of an error message when the user enters an amount to the units above a certain unachievable BMI such as 60, therefore the input would not be infinite to correct inputting mistakes or the incorrect use of the application.
 2. Improve the application by presenting the BMI to two decimal points, this would prevent the long numbered BMI measurement that is presented after calculation.
 3. Better presentation of text boxes for input within the web app version of the application and an option in which the user can choose between imperial and metric measurements which will decide on which text boxes are presented, this would prevent the confusion when entering values for a BMI calculation as there are both the metric and imperial text boxes present but the user should only input values into one of the two.
