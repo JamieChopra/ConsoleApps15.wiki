@@ -64,18 +64,18 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 10 | Imperial BMI = 39 | Stone = 14; Pounds = 4; Feet = 5; Inches = 0 | BMI = 39 Prints a message stating they're Obese Class 2 | BMI = 39.0 'You are in obese class 2.' | Successful |
 | 11 | Imperial BMI = 40 | Stone = 14; Pounds = 9; Feet = 5; Inches = 0 | BMI = 40 Prints a message stating they're Obese Class 3 | BMI = 40.0 'You are in obese class 3.' | Successful |
 | 12 | Imperial BMI = >40 | Stone = 18; Pounds = 0; Feet = 5; Inches = 0 | BMI = >40 Prints a message stating they're Obese Class 3 | BMI = 49.21 'You are in obese class 3.' | Successful |
-| 13 | Metric BMI = 0 | Centimetres = 0; Kilograms = 0; | BMI = 0 Prints a message stating they're underweight | BMI = 0 'You are underweight.' | Successful |
-| 14 | Metric BMI = 18 | Centimetres = 180; Kilograms = 59; | BMI = 18 Prints a message stating they're underweight | BMI = 18 'You are underweight.' | Successful |
-| 15 | Metric BMI = 19 | Centimetres = 180; Kilograms = 62; | BMI = 19 Prints a message stating they're at a normal weight | BMI = 19 'You are a normal weight.' | Successful |
-| 16 | Metric BMI = 24 | Centimetres = 180; Kilograms = 79; | BMI = 24 Prints a message stating they're at a normal weight | BMI = 24 'You are a normal weight.' | Successful |
-| 17 | Metric BMI = 25 | Centimetres = 180; Kilograms = 82; | BMI = 25 Prints a message stating they're overweight | BMI = 25 'You are a overweight.' | Successful |
-| 18 | Metric BMI = 29 | Centimetres = 180; Kilograms = 95; | BMI = 29 Prints a message stating they're overweight | BMI = 29 'You are a overweight.' | Successful |
-| 19 | Metric BMI = 30 | Centimetres = 180; Kilograms = 98; | BMI = 30 Prints a message stating they're Obese Class 1 | BMI = 30 'You are in obese class 1.' | Successful |
-| 20 | Metric BMI = 34 | Centimetres = 152; Kilograms = 79; | BMI = 34 Prints a message stating they're Obese Class 1 | BMI = 34 'You are in obese class 1.' | Successful |
-| 21 | Metric BMI = 35 | Centimetres = 152; Kilograms = 82; | BMI = 35 Prints a message stating they're Obese Class 2 | BMI = 35 'You are in obese class 2.' | Successful |
-| 22 | Metric BMI = 39 | Centimetres = 152; Kilograms = 90; | BMI = 39 Prints a message stating they're Obese Class 2 | BMI = 39 'You are in obese class 2.' | Successful |
-| 23 | Metric BMI = 40 | Centimetres = 152; Kilograms = 93; | BMI = 40 Prints a message stating they're Obese Class 3 | BMI = 40 'You are in obese class 3.' | Successful |
-| 24 | Metric BMI = >40 | Centimetres = 152; Kilograms = 120; | BMI = >40 Prints a message stating they're Obese Class 3 | BMI = CHANGE THIS 'You are in obese class 3.' | Successful |
+| 13 | Metric BMI = 0 | Centimetres = 0; Kilograms = 0; | BMI = 0 Prints an error message | 'Your current BMI is NaN' | Successful |
+| 14 | Metric BMI = 18 | Centimetres = 180; Kilograms = 59; | BMI = 18 Prints a message stating they're underweight | BMI = 18.2 'You are underweight.' | Successful |
+| 15 | Metric BMI = 19 | Centimetres = 180; Kilograms = 62; | BMI = 19 Prints a message stating they're at a normal weight | BMI = 19.1 'You are a normal weight.' | Successful |
+| 16 | Metric BMI = 24 | Centimetres = 180; Kilograms = 79; | BMI = 24 Prints a message stating they're at a normal weight | BMI = 24.3 'You are a normal weight.' | Successful |
+| 17 | Metric BMI = 25 | Centimetres = 180; Kilograms = 82; | BMI = 25 Prints a message stating they're overweight | BMI = 25.3 'You are a overweight.' | Successful |
+| 18 | Metric BMI = 29 | Centimetres = 180; Kilograms = 95; | BMI = 29 Prints a message stating they're overweight | BMI = 29.3 'You are a overweight.' | Successful |
+| 19 | Metric BMI = 30 | Centimetres = 180; Kilograms = 98; | BMI = 30 Prints a message stating they're Obese Class 1 | BMI = 30.2 'You are in obese class 1.' | Successful |
+| 20 | Metric BMI = 34 | Centimetres = 152; Kilograms = 79; | BMI = 34 Prints a message stating they're Obese Class 1 | BMI = 34.1 'You are in obese class 1.' | Successful |
+| 21 | Metric BMI = 35 | Centimetres = 152; Kilograms = 82; | BMI = 35 Prints a message stating they're Obese Class 2 | BMI = 35.4 'You are in obese class 2.' | Successful |
+| 22 | Metric BMI = 39 | Centimetres = 152; Kilograms = 90; | BMI = 39 Prints a message stating they're Obese Class 2 | BMI = 38.9 'You are in obese class 2.' | Successful |
+| 23 | Metric BMI = 40 | Centimetres = 152; Kilograms = 93; | BMI = 40 Prints a message stating they're Obese Class 3 | BMI = 40.2 'You are in obese class 3.' | Successful |
+| 24 | Metric BMI = >40 | Centimetres = 152; Kilograms = 120; | BMI = >40 Prints a message stating they're Obese Class 3 | BMI = 51.9 'You are in obese class 3.' | Successful |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
