@@ -76,10 +76,11 @@ The Application should:
 | 01 | Invalid distance | miles = 1.0m | Error Message |  | Attempted to implement but had issue |
 | 02 | Invalid unit | choice = 55 | Error Message | Prints "You have entered an invalid value." | Successful |
 | 03 | Invalid number | choice = "miles" | Error Message | Prints "You have entered an invalid value." | Successful |
+
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An improvement that can be made to further this application is the addition of Yards and Kilometres, this would allow for a larger range of calculations and account for all measurement
+units.
+2. Allow the user to save conversions for future reference, this addition to the web app would encourage users to return to the website.
+3. Adding error message for invalid distance, I was unable to implement this error message as every time a string was input the application would crash.
+4. Improving the web presentation, the html of the web view could be improved with the addition of buttons and a better layout, however this was limited by my knowledge of CSS and HTML.
+5. The final improvement and necessary improvement would be to make the web app public, however this would require a web server in order to host it and a greater knowledge of HTML and CSS.
