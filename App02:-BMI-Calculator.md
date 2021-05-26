@@ -52,18 +52,18 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Imperial BMI = 0 | Stone = 0 Pounds = 0 Feet = 0 Inches = 0 | BMI = 0 Prints a message stating they're underweight | BMI = 0 'You are underweight.' | Successful |
-| 02 | Imperial BMI = 18 | Stone = 9 Pounds = 9 Feet = 6 Inches = 0 | BMI = 18 Prints a message stating they're underweight | BMI = 18 'You are underweight.' | Successful |
-| 03 | Imperial BMI = 19 | Stone = 10 Pounds = 0 Feet = 6 Inches = 0 | BMI = 19 Prints a message stating they're at a normal weight | BMI = 19 'You are a normal weight.' | Successful |
-| 04 | Imperial BMI = 24 | Stone = 12 Pounds = 12 Feet = 6 Inches = 0 | BMI = 24 Prints a message stating they're at a normal weight | BMI = 24 'You are a normal weight.' | Successful |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 | Successful |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218 | Successful |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | Successful |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2 | Successful |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | Successful |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Successful |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | Successful |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | Successful |
+| 01 | Imperial BMI = 0 | Stone = 0; Pounds = 0; Feet = 0; Inches = 0 | BMI = 0 Prints a message stating they're underweight | BMI = 0 'You are underweight.' | Successful |
+| 02 | Imperial BMI = 18 | Stone = 9; Pounds = 9; Feet = 6; Inches = 0 | BMI = 18 Prints a message stating they're underweight | BMI = 18 'You are underweight.' | Successful |
+| 03 | Imperial BMI = 19 | Stone = 10; Pounds = 0; Feet = 6; Inches = 0 | BMI = 19 Prints a message stating they're at a normal weight | BMI = 19 'You are a normal weight.' | Successful |
+| 04 | Imperial BMI = 24 | Stone = 12; Pounds = 12; Feet = 6; Inches = 0 | BMI = 24 Prints a message stating they're at a normal weight | BMI = 24 'You are a normal weight.' | Successful |
+| 05 | Imperial BMI = 25 | Stone = 13; Pounds = 3; Feet = 6; Inches = 0 | BMI = 25 Prints a message stating they're overweight | BMI = 25 'You are a overweight.' | Successful |
+| 06 | Imperial BMI = 29 | Stone = 15; Pounds = 5; Feet = 6; Inches = 0 | BMI = 29 Prints a message stating they're overweight | BMI = 29 'You are a overweight.' | Successful |
+| 07 | Imperial BMI = 30 | Stone = 11; Pounds = 1; Feet = 5; Inches = 0 | BMI = 30 Prints a message stating they're Obese Class 1 | BMI = 30 'You are in obese class 1.' | Successful |
+| 08 | Imperial BMI = 34 | Stone = 12; Pounds = 7; Feet = 5; Inches = 0 | BMI = 34 Prints a message stating they're Obese Class 1 | BMI = 34 'You are in obese class 1.' | Successful |
+| 09 | Imperial BMI = 35 | Stone = 12; Pounds = 12; Feet = 5; Inches = 0 | BMI = 35 Prints a message stating they're Obese Class 2 | BMI = 35 'You are in obese class 2.' | Successful |
+| 10 | Imperial BMI = 39 | Stone = 14; Pounds = 4; Feet = 5; Inches = 0 | BMI = 39 Prints a message stating they're Obese Class 2 | BMI = 39 'You are in obese class 2.' | Successful |
+| 11 | Imperial BMI = 40 | Stone = 14; Pounds = 9; Feet = 5; Inches = 0 | BMI = 40 Prints a message stating they're Obese Class 3 | BMI = 40 'You are in obese class 3.' | Successful |
+| 12 | Imperial BMI = >40 | Stone = 18; Pounds = 0; Feet = 5; Inches = 0 | BMI = >40 Prints a message stating they're Obese Class 3 | BMI = CHANGE THIS 'You are in obese class 3.' | Successful |
 | 13 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Successful |
 | 14 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Successful |
 | 15 | Feet to Miles | feet = 5280 | 1.0 | 1 | Successful |
