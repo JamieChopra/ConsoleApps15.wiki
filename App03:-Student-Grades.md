@@ -25,10 +25,20 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram (12 Marks)
 *to be inserted by the student*
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+![Class Diagram](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/Class%20Diagrams/App03%20Class%20Diagram.png)
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20App%20Testing%201.png" width="250" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20App%20Testing%202.png" width="250" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20App%20Testing%203.png" width="250" /> 
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20App%20Testing%204.png" width="250" />  
+
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20Web%20Testing.png" width="250" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20Web%20Testing%202.png" width="250" /> 
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20Web%20Testing%203.png" width="250" />
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20Web%20Testing%204.png" width="250" /> 
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/App03%20Web%20Testing%205.png" width="250" />
+
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
