@@ -27,9 +27,17 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/Class%20Diagrams/App04%20Class%20Diagram.png)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-### Black Box Testing
-*NONE*
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%201.png" width="250" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%202.png" width="250" /> 
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%203.png" width="250" />
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%204.png" width="250" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%205.png" width="250" /> 
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%206.png" width="250" />
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%207.png" width="250" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%208.png" width="250" /> 
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%209.png" width="250" />
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%2010.png" width="250" />
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
