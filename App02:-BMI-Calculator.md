@@ -39,14 +39,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-### Web Screen Shots (12 Marks)
-*Please replace these examples*    
+![BMI Calculator](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/Testing%20App02/ConsoleApp%20Test%201.png)
+![BMI Calculator](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/Testing%20App02/ConsoleApp%20Test%202.png)     
+### Web Screen Shots (12 Marks)   
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/Testing%20App02/WebApp%20Test%201.png" width="400" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/Testing%20App02/WebApp%20Test%202.png" width=400" />    
+<img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/Testing%20App02/WebApp%20Test%203.png" width=400" />     
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
