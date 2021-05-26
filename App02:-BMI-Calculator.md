@@ -50,6 +50,33 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Imperial BMI = 0 | Stone = 0 Pounds = 0 Feet = 0 Inches = 0 | BMI = 0 Prints a message stating they're underweight | BMI = 0 'You are underweight.' | Successful |
+| 02 | Imperial BMI = 18 | Stone = 9 Pounds = 9 Feet = 6 Inches = 0 | BMI = 18 Prints a message stating they're underweight | BMI = 18 'You are underweight.' | Successful |
+| 03 | Imperial BMI = 19 | Stone = 10 Pounds = 0 Feet = 6 Inches = 0 | BMI = 19 Prints a message stating they're at a normal weight | BMI = 19 'You are a normal weight.' | Successful |
+| 04 | Imperial BMI = 24 | Stone = 12 Pounds = 12 Feet = 6 Inches = 0 | BMI = 24 Prints a message stating they're at a normal weight | BMI = 24 'You are a normal weight.' | Successful |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 | Successful |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218 | Successful |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | Successful |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2 | Successful |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | Successful |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Successful |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | Successful |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | Successful |
+| 13 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Successful |
+| 14 | Miles to Feet | miles = 2.0 | 10560 | 10560 | Successful |
+| 15 | Feet to Miles | feet = 5280 | 1.0 | 1 | Successful |
+| 16 | Feet to Miles | feet = 10560 | 2.0 | 2 | Successful |
+| 17 | Miles to Metres | miles = 1.0 | 1609.34 | 1609 | Successful |
+| 18 | Miles to Metres | miles = 1.0 | 3218.69 | 3218 | Successful |
+| 19 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | Successful |
+| 20 | Miles to Metres | metres = 3218.69 | 2.0 | 2 | Successful |
+| 21 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | Successful |
+| 22 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Successful |
+| 23 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | Successful |
+| 24 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | Successful |
+
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
