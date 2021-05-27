@@ -40,9 +40,8 @@ The user can:-
 <img src="https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Testing/App04%20Testing%2010.png" width="250" />
 
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. When creating a photo post, the user is required to manually create a timestamp, this could be changed by automatically implementing it into the code, therefore when creating a photo post the timestamp will be automatically generated.
+2. Allow users to upload their own pictures to the web application, this would increase usability as the users would no longer be required to choose from the limited variety of pictures that are available to be uploaded.
+3. Some of the views and layout when using mobile technology is limited and certain aspects are cut off the screen view, therefore the implementation of scalability when changing the size of the web application can be improved, however this would require a greater understanding of HTML and CSS.
+4. Comments are only viewable once a message / photo post is directly accessed by a user, therefore this could be improved by presenting the comments along with each individual post.
+5. The presentation of the posts feed could be improved, this could be implemented by a switch in the HTML layout of the posts page and create a more readable and interactable page in which you could directly like, unlike and comment on a post.
