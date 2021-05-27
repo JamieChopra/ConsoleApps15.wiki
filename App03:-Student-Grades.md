@@ -42,9 +42,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing (44 Marks)
 ![Unit Testing](https://github.com/JamieChopra/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Testing/Test%20Explorer.png)
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. On the console application allow a user to add students to the list (or create a list of students themselves), this would increase the usability of the application however it is already implemented into the Web Application version.
+2. Allow the user to add their own chart for the grade boundaries for their given class, this would help users of the web application in showing their students how close they were and how far they were giving them the motivation to work harder for a better grade.
+3. Add a view only screen for the users, this would increase the usability of the application as a teacher could use the application to store students marks and allow them to separately access their own mark without being able to edit it.
+4. The addition of a comment that can be added to each student mark, if the view only screen for the users was implemented, this could further the application and allow a teacher user to present their students with improvements that can be made to their work in order to gain a higher mark/grade.
+5. The addition of multiple marks for a student, most modules in courses require multiple tests/coursework pieces and therefore each require marks, these could then be combined to create a final mark for the module for a user.
