@@ -1,6 +1,6 @@
 # Wiki Home Page: Jamie Chopra ID: 22015094
 ## Course: BSc Cyber Security
-This repository demonstrates my experience in C# coding
+This repository demonstrates my experience in C# coding through the development of multiple Web Applications with a documented software development cycle for each application.
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/JamieChopra/ConsoleApps15/wiki/App01:-Distance-Converter)   
 2. [App02: BMI Calculator](https://github.com/JamieChopra/ConsoleApps15/wiki/App02:-BMI-Calculator)   
