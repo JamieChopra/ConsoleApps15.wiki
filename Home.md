@@ -1,7 +1,6 @@
 # Wiki Home Page: Jamie Chopra ID: 22015094
 ## Course: BSc Cyber Security
 This repository demonstrates my experience in C# coding
-## CO453 Lesson : Tue 10:30 Nick
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/JamieChopra/ConsoleApps15/wiki/App01:-Distance-Converter)   
 2. [App02: BMI Calculator](https://github.com/JamieChopra/ConsoleApps15/wiki/App02:-BMI-Calculator)   
