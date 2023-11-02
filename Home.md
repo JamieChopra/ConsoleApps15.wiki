@@ -1,7 +1,6 @@
 # Wiki Home Page: Jamie Chopra ID: 22015094
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BSc Cyber Security
-A paragraph of your interests in computing and why you enrolled in your course
+This repository demonstrates my experience in C# coding
 ## CO453 Lesson : Tue 10:30 Nick
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/JamieChopra/ConsoleApps15/wiki/App01:-Distance-Converter)   
