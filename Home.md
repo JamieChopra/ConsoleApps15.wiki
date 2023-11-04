@@ -1,7 +1,7 @@
-# CO453-20S2 Application Programming (C#)
+# CO452-20S1 Programming Concepts (Java)
 Jamie Chopra
 ## Course: BSc Cyber Security
-This repository demonstrates my experience in C# coding through the development of multiple Web Applications with a documented software development cycle for each application.
+This GitHub repository is a display of multiple applications I developed using the Java Programming Language
 ## Applications
 1. [App01: Distance Converter](https://github.com/JamieChopra/ConsoleApps15/wiki/App01:-Distance-Converter)   
 2. [App02: BMI Calculator](https://github.com/JamieChopra/ConsoleApps15/wiki/App02:-BMI-Calculator)   
