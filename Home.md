@@ -1,4 +1,5 @@
-# Wiki Home Page: Jamie Chopra ID: 22015094
+# CO453-20S2 Application Programming (C#)
+## by Jamie Chopra
 ## Course: BSc Cyber Security
 This repository demonstrates my experience in C# coding through the development of multiple Web Applications with a documented software development cycle for each application.
 ## Applications
